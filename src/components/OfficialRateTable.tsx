@@ -72,7 +72,7 @@ export const OfficialRateTable: React.FC<OfficialRateTableProps> = ({
           </div>
           <img
             src="/assets/aistudio/WhatsApp_Image_2026-11-24_at_3.47.00_PM_edbeff56.jpeg"
-            alt="Tabela oficial de parcelas RP Financeira CNPJ 44.431.431/0001-91"
+            alt="Tabela oficial de parcelas RP Financeira CNPJ 44.431.743/0001-91"
             referrerPolicy="no-referrer"
             className="w-full max-w-4xl mx-auto rounded-lg border border-zinc-200"
           />

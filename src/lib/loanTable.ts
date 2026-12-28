@@ -1,7 +1,7 @@
 export const COMPANY_INFO = {
   name: 'RP FINANCEIRA',
   legalName: 'RP FINANCEIRA CRÉDITO PESSOAL LTDA.',
-  cnpj: '44.431.431/0001-91',
+  cnpj: '44.431.743/0001-91',
   monthlyRatePercent: 1.35,
   exactMonthlyRate: 0.01348,
   annualRatePercent: 17.44,
@@ -18,7 +18,7 @@ export interface RateTableRow {
   installments: Record<InstallmentCount, number>;
 }
 
-// Valores oficiais conforme tabela RP FINANCEIRA (CNPJ: 44.431.431/0001-91)
+// Valores oficiais conforme tabela RP FINANCEIRA (CNPJ: 44.431.743/0001-91)
 export const OFFICIAL_RATE_TABLE: RateTableRow[] = [
   {
     amount: 5000,
